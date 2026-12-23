@@ -1,0 +1,18 @@
+schema_version: 1
+slug: q-adapt
+hardware_target: teensy41-pmu
+hil_mode: required_teensy41_pmu
+required_checks:
+- ssh_host
+- arm_none_eabi_gcc
+- arm_none_eabi_size
+- teensy_flasher
+- udev_teensy_rules
+- dialout_group
+- teensy41_usb
+- firmware_source
+optional_checks:
+- can0_socketcan
+notes: Requires Teensy 4.1 (NXP i.MX RT1062 Cortex-M7 @ 600 MHz) over USB-CDC for
+  real DWT_CYCCNT ML-KEM/ML-DSA & warm micro-reboot timing; CAN-FD transceiver optional
+  for ISO-TP OTA phase.

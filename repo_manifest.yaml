@@ -1,0 +1,16 @@
+schema_version: 1
+slug: q-adapt
+title: 'Q-Adapt: Sub-Second Quantum-Safe Micro-Reboot & PUF-Anchored Measured Boot
+  for ECUs'
+objective_id: q-adapt
+hardware_target: teensy41-pmu
+venue_targets: IEEE RTSS / ACM CCS / NDSS / IEEE TIFS
+default_compute_target: ubuntu-lab
+deliverables:
+- experiment
+- article
+- product
+locked_paths:
+- repo_manifest.yaml
+- specs/
+- tests/locked/
